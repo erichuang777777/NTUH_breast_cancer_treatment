@@ -1,0 +1,1 @@
+((INSEMA[Title/Abstract] AND "New England Journal of Medicine"[Journal]) OR (SOUND[Title/Abstract] AND "JAMA Oncology"[Journal]))

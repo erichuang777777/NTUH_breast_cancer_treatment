@@ -1,0 +1,1 @@
+((KATHERINE[Title/Abstract] AND ("overall survival"[Title/Abstract] OR "final analysis"[Title/Abstract])) OR (APHINITY[Title/Abstract] AND "overall survival"[Title/Abstract]) OR DESTINY-Breast05[Title/Abstract])

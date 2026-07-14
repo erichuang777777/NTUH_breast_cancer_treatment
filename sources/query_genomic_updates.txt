@@ -1,0 +1,1 @@
+((TAILORx[Title/Abstract] AND ("long-term"[Title/Abstract] OR "12-year"[Title/Abstract] OR "late recurrence"[Title/Abstract])) OR (RxPONDER[Title/Abstract] AND (update[Title/Abstract] OR survival[Title/Abstract])) OR (MINDACT[Title/Abstract] AND (update[Title/Abstract] OR "long-term"[Title/Abstract])))

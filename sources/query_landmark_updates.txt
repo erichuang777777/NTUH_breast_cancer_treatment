@@ -1,0 +1,1 @@
+("INSEMA"[Title/Abstract] OR "SOUND randomized"[Title/Abstract] OR "PRIME II"[Title/Abstract] OR "FAST-Forward"[Title/Abstract] OR "monarchE"[Title/Abstract] OR "NATALEE"[Title/Abstract] OR "SOFT and TEXT"[Title/Abstract] OR "KEYNOTE-522"[Title/Abstract] OR "KATHERINE"[Title/Abstract] OR "APHINITY"[Title/Abstract] OR "DESTINY-Breast05"[Title/Abstract]) AND breast[Title/Abstract]

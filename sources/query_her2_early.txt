@@ -1,0 +1,1 @@
+"Breast Neoplasms"[MeSH] AND (KATHERINE OR APHINITY OR "trastuzumab deruxtecan" OR "T-DM1") AND (HER2 OR ERBB2) AND (early OR adjuvant OR residual)

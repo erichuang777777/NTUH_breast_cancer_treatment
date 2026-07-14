@@ -1,0 +1,78 @@
+{
+  "query": "((INSEMA[Title/Abstract] AND \"New England Journal of Medicine\"[Journal]) OR (SOUND[Title/Abstract] AND \"JAMA Oncology\"[Journal]))",
+  "count": 6,
+  "results": [
+    {
+      "pmid": "38512296",
+      "doi": "10.1001/jamaoncol.2024.0125",
+      "title": "The SOUND Randomized Clinical Trial Results.",
+      "authors": "Radhakrishnan, Lakshmi and Vuthaluru, Seenu",
+      "journal": "JAMA oncology",
+      "year": "2024",
+      "volume": "10",
+      "issue": "5",
+      "pages": "676",
+      "abstract": ""
+    },
+    {
+      "pmid": "38512291",
+      "doi": "10.1001/jamaoncol.2024.0122",
+      "title": "The SOUND Randomized Clinical Trial Results.",
+      "authors": "Beduk Esen, Caglayan Selenge and Yildirim, Berna Akkus",
+      "journal": "JAMA oncology",
+      "year": "2024",
+      "volume": "10",
+      "issue": "5",
+      "pages": "675-676",
+      "abstract": ""
+    },
+    {
+      "pmid": "38512288",
+      "doi": "10.1001/jamaoncol.2024.0128",
+      "title": "The SOUND Randomized Clinical Trial Results.",
+      "authors": "Garg, Nidhi and Thorat, Mangesh A and Kothari, Ashutosh S",
+      "journal": "JAMA oncology",
+      "year": "2024",
+      "volume": "10",
+      "issue": "5",
+      "pages": "676-677",
+      "abstract": ""
+    },
+    {
+      "pmid": "38512285",
+      "doi": "10.1001/jamaoncol.2024.0131",
+      "title": "The SOUND Randomized Clinical Trial Results-Reply.",
+      "authors": "Gentilini, Oreste Davide",
+      "journal": "JAMA oncology",
+      "year": "2024",
+      "volume": "10",
+      "issue": "5",
+      "pages": "677-678",
+      "abstract": ""
+    },
+    {
+      "pmid": "37733364",
+      "doi": "10.1001/jamaoncol.2023.3759",
+      "title": "Sentinel Lymph Node Biopsy vs No Axillary Surgery in Patients With Small Breast Cancer and Negative Results on Ultrasonography of Axillary Lymph Nodes: The SOUND Randomized Clinical Trial.",
+      "authors": "Gentilini, Oreste Davide and Botteri, Edoardo and Sangalli, Claudia and Galimberti, Viviana and Porpiglia, Mauro and Agresti, Roberto and Luini, Alberto and Viale, Giuseppe and Cassano, Enrico and Peradze, Nickolas and Toesca, Antonio and Massari, Giulia and Sacchini, Virgilio and Munzone, Elisabetta and Leonardi, Maria Cristina and Cattadori, Francesca and Di Micco, Rosa and Esposito, Emanuela and Sgarella, Adele and Cattaneo, Silvia and Busani, Massimo and Dessena, Massimo and Bianchi, Anna and Cretella, Elisabetta and Ripoll Orts, Francisco and Mueller, Michael and Tinterri, Corrado and Chahuan Manzur, Badir Jorge and Benedetto, Chiara and Veronesi, Paolo",
+      "journal": "JAMA oncology",
+      "year": "2023",
+      "volume": "9",
+      "issue": "11",
+      "pages": "1557-1564",
+      "abstract": "Sentinel lymph node biopsy (SLNB) is the standard of care for axillary node staging of patients with early breast cancer (BC), but its necessity can be questioned since surgery for examination of axillary nodes is not performed with curative intent."
+    },
+    {
+      "pmid": "37733358",
+      "doi": "10.1001/jamaoncol.2023.3667",
+      "title": "Sentinel Node Biopsy for Early Breast Cancer-A SOUND for De-escalation.",
+      "authors": "Khan, Seema A",
+      "journal": "JAMA oncology",
+      "year": "2023",
+      "volume": "9",
+      "issue": "11",
+      "pages": "1501-1503",
+      "abstract": ""
+    }
+  ]
+}

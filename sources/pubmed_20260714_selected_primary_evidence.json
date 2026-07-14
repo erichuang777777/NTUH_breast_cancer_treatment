@@ -1,0 +1,138 @@
+{
+  "query": "(39665649[PMID] OR 37733364[PMID] OR 42134381[PMID] OR 36791159[PMID] OR 36521078[PMID] OR 41110697[PMID] OR 41320342[PMID] OR 39282906[PMID] OR 39813643[PMID] OR 39259927[PMID] OR 41370739[PMID])",
+  "count": 11,
+  "results": [
+    {
+      "pmid": "42134381",
+      "doi": "10.1016/S1470-2045(26)00076-8",
+      "title": "Hypofractionated breast radiotherapy for 1 week versus 3 weeks (FAST-Forward): 10-year efficacy and late normal tissue effects from a multicentre, open-label, non-inferiority, phase 3, randomised controlled trial and 5-year efficacy results from a randomised axillary substudy.",
+      "authors": "Brunt, Adrian Murray and Cafferty, Fay H and Kirby, Anna M and Patel, Jaymini and Sydenham, Mark A and Haviland, Joanne S and Griffin, Susan and Chivardi, Carlos and Fleming, Helen and Coles, Charlotte E and Bloomfield, David J and Chan, Charlie and Cleator, Susan and Goodman, Andy and Griffin, Clare L and Kirwan, Cliona C and Nabi, Zohal and Sawyer, Elinor and Somaiah, Navita and Syndikus, Isabel and Venables, Karen and Wheatley, Duncan A and Yarnold, John R and Bliss, Judith M",
+      "journal": "The Lancet. Oncology",
+      "year": "2026",
+      "volume": "27",
+      "issue": "6",
+      "pages": "686-698",
+      "abstract": "FAST-Forward aimed to identify a 1-week adjuvant radiotherapy schedule for early-stage breast cancer that was as safe and efficacious as the standard 3-week schedule of 40 Gy in 15 fractions over 3 weeks. Primary analysis showed non-inferiority of 5-year ipsilateral breast recurrence for 26 Gy and 27 Gy in five fractions over 1 week, with 26 Gy also having similar results to 40 Gy for normal tissue effects. Here, we report 10-year outcomes of the FAST-Forward trial and 5-year efficacy outcomes of a substudy assessing the approach in patients requiring axillary treatment."
+    },
+    {
+      "pmid": "41370739",
+      "doi": "10.1056/NEJMoa2514661",
+      "title": "Trastuzumab Deruxtecan in Residual HER2-Positive Early Breast Cancer.",
+      "authors": "Loibl, Sibylle and Park, Yeon Hee and Shao, Zhiming and Huang, Chiun-Sheng and Barrios, Carlos and Abraham, Jame and Prat, Aleix and Niikura, Naoki and Im, Seock-Ah and Li, Wei and Li, Huiping and Wang, Yongsheng and Yao, Herui and Kim, Sung-Bae and Geng, Cui-Zhi and Rodriguez Pantigoso, Wuilbert and Ram\u00edrez Godinez, Francisco Javier and Song, Chuangui and Ching Chang, Yuan and Antoniazzi, Augusto and Chen, Shin-Cheh and Li, Zhigao and Nowecki, Zbigniew and Lim, Joline and Mathias, Elton and Sato, Yuta and Lu, Wenjing and Abdel-Monem, Hanan and Untch, Michael and Geyer, Charles E",
+      "journal": "The New England journal of medicine",
+      "year": "2026",
+      "volume": "394",
+      "issue": "9",
+      "pages": "845-857",
+      "abstract": "Patients with human epidermal growth factor receptor 2 (HER2)-positive early breast cancer and residual disease after neoadjuvant therapy are at high risk for recurrence."
+    },
+    {
+      "pmid": "41320342",
+      "doi": "10.1016/j.esmoop.2025.105858",
+      "title": "Adjuvant ribociclib plus nonsteroidal aromatase inhibitor therapy in patients with HR-positive/HER2-negative early breast cancer: 5-year follow-up of NATALEE efficacy outcomes and updated overall survival.",
+      "authors": "Crown, J and Stroyakovskii, D and Yardley, D A and Huang, C-S and Fasching, P A and Bardia, A and Chia, S and Im, S-A and Martin, M and Xu, B and Barrios, C H and Untch, M and Moroose, R and Hurvitz, S A and Hortobagyi, G N and Slamon, D J and Visco, F and Spera, G and Zarate, J P and Halligan, D and Li, Z and Loi, S",
+      "journal": "ESMO open",
+      "year": "2025",
+      "volume": "10",
+      "issue": "11",
+      "pages": "105858",
+      "abstract": "At the primary efficacy analysis of the NATALEE phase III trial, ribociclib plus a nonsteroidal aromatase inhibitor (NSAI) demonstrated a statistically significant improvement in invasive disease-free survival (iDFS) versus NSAI alone in patients with hormone receptor (HR)-positive/human epidermal growth factor receptor 2 (HER2)-negative early breast cancer (EBC). Continued follow-up of efficacy outcomes is important in assessing the durability of treatment benefit. We report 5-year estimates of efficacy outcomes, including an udpated analysis of overall survival (OS)."
+    },
+    {
+      "pmid": "41110697",
+      "doi": "10.1016/j.annonc.2025.10.005",
+      "title": "Overall survival with abemaciclib in early breast cancer.",
+      "authors": "Johnston, S and Martin, M and O'Shaughnessy, J and Hegg, R and Tolaney, S M and Guarneri, V and Del Mastro, L and Campone, M and Sohn, J and Boyle, F and Cortes, J and Rugo, H S and Goetz, M P and Hamilton, E P and Huang, C-S and Senkus, E and Cicin, I and Testa, L and Neven, P and Huober, J and Shao, Z and Wei, R and Munoz, M and San Antonio, B and Shahir, A and Rastogi, P and Harbeck, N",
+      "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+      "year": "2026",
+      "volume": "37",
+      "issue": "2",
+      "pages": "155-165",
+      "abstract": "Adjuvant abemaciclib combined with endocrine therapy (ET) significantly improved invasive disease-free survival (IDFS) in patients with hormone receptor (HR)-positive, human epidermal growth factor 2 (HER2)-negative, node-positive, high-risk early breast cancer (EBC). The impact on overall survival (OS) remained unknown."
+    },
+    {
+      "pmid": "39813643",
+      "doi": "10.1056/NEJMoa2406070",
+      "title": "Survival with Trastuzumab Emtansine in Residual HER2-Positive Breast Cancer.",
+      "authors": "Geyer, Charles E and Untch, Michael and Huang, Chiun-Sheng and Mano, Max S and Mamounas, Eleftherios P and Wolmark, Norman and Rastogi, Priya and Schneeweiss, Andreas and Redondo, Andres and Fischer, Hans H and D'Hondt, V\u00e9ronique and Conlin, Alison K and Guarneri, Valentina and Wapnir, Irene L and Jackisch, Christian and Arce-Salinas, Claudia and Fasching, Peter A and DiGiovanna, Michael P and Crown, John P and Wuelfing, Pia and Shao, Zhimin and Rota Caremoli, Elena and Bonnefoi, Herv\u00e9 R and Hennessy, Bryan T and Stamatovic, Ljiljana and Castro-Salguero, Hugo and Brufsky, Adam M and Knott, Adam and Siddiqui, Asna and Lambertini, Chiara and Boulet, Thomas and Nyawira, Beatrice and Restuccia, Eleonora and Loibl, Sibylle",
+      "journal": "The New England journal of medicine",
+      "year": "2025",
+      "volume": "392",
+      "issue": "3",
+      "pages": "249-257",
+      "abstract": "Patients with human epidermal growth factor receptor 2 (HER2)-positive early breast cancer with residual invasive disease after neoadjuvant systemic therapy have a high risk of recurrence and death. The primary analysis of KATHERINE, a phase 3, open-label trial, showed that the risk of invasive breast cancer or death was 50% lower with adjuvant trastuzumab emtansine (T-DM1) than with trastuzumab alone."
+    },
+    {
+      "pmid": "39665649",
+      "doi": "10.1056/NEJMoa2412063",
+      "title": "Axillary Surgery in Breast Cancer - Primary Results of the INSEMA Trial.",
+      "authors": "Reimer, Toralf and Stachs, Angrit and Veselinovic, Kristina and K\u00fchn, Thorsten and Heil, J\u00f6rg and Polata, Silke and Marm\u00e9, Frederik and M\u00fcller, Thomas and Hildebrandt, Guido and Krug, David and Ataseven, Beyhan and Reitsamer, Roland and Ruth, Sylvia and Denkert, Carsten and Bekes, Inga and Zahm, Dirk-Michael and Thill, Marc and Golatta, Michael and Holtschmidt, Johannes and Knauer, Michael and Nekljudova, Valentina and Loibl, Sibylle and Gerber, Bernd",
+      "journal": "The New England journal of medicine",
+      "year": "2025",
+      "volume": "392",
+      "issue": "11",
+      "pages": "1051-1064",
+      "abstract": "Whether surgical axillary staging as part of breast-conserving therapy can be omitted without compromising survival has remained unclear."
+    },
+    {
+      "pmid": "39282906",
+      "doi": "10.1056/NEJMoa2409932",
+      "title": "Overall Survival with Pembrolizumab in Early-Stage Triple-Negative Breast Cancer.",
+      "authors": "Schmid, Peter and Cortes, Javier and Dent, Rebecca and McArthur, Heather and Pusztai, Lajos and K\u00fcmmel, Sherko and Denkert, Carsten and Park, Yeon Hee and Hui, Rina and Harbeck, Nadia and Takahashi, Masato and Im, Seock-Ah and Untch, Michael and Fasching, Peter A and Mouret-Reynier, Marie-Ange and Foukakis, Theodoros and Ferreira, Marta and Cardoso, Fatima and Zhou, Xuan and Karantza, Vassiliki and Tryfonidis, Konstantinos and Aktan, Gursel and O'Shaughnessy, Joyce",
+      "journal": "The New England journal of medicine",
+      "year": "2024",
+      "volume": "391",
+      "issue": "21",
+      "pages": "1981-1991",
+      "abstract": "In patients with early-stage triple-negative breast cancer, the phase 3 KEYNOTE-522 trial showed significant improvements in pathological complete response and event-free survival with the addition of pembrolizumab to platinum-containing chemotherapy. Here we report the final results for overall survival."
+    },
+    {
+      "pmid": "39259927",
+      "doi": "10.1200/JCO.23.02505",
+      "title": "Adjuvant Pertuzumab and Trastuzumab in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer in the APHINITY Trial: Third Interim Overall Survival Analysis With Efficacy Update.",
+      "authors": "Loibl, Sibylle and Jassem, Jacek and Sonnenblick, Amir and Parlier, Damien and Winer, Eric and Bergh, Jonas and Gelber, Richard D and Restuccia, Eleonora and Im, Young-Hyuck and Huang, Chiun-Sheng and Dalenc, Florence and Calvo, Isabel and Procter, Marion and Caballero, Carmela and Clark, Emma and Raimbault, Alice and McConnell, Robin and Monturus, Estefania and de Azambuja, Evandro and Gomez, Henry L and Bliss, Judith and Viale, Giuseppe and Bines, Jose and Piccart, Martine",
+      "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+      "year": "2024",
+      "volume": "42",
+      "issue": "31",
+      "pages": "3643-3651",
+      "abstract": ""
+    },
+    {
+      "pmid": "37733364",
+      "doi": "10.1001/jamaoncol.2023.3759",
+      "title": "Sentinel Lymph Node Biopsy vs No Axillary Surgery in Patients With Small Breast Cancer and Negative Results on Ultrasonography of Axillary Lymph Nodes: The SOUND Randomized Clinical Trial.",
+      "authors": "Gentilini, Oreste Davide and Botteri, Edoardo and Sangalli, Claudia and Galimberti, Viviana and Porpiglia, Mauro and Agresti, Roberto and Luini, Alberto and Viale, Giuseppe and Cassano, Enrico and Peradze, Nickolas and Toesca, Antonio and Massari, Giulia and Sacchini, Virgilio and Munzone, Elisabetta and Leonardi, Maria Cristina and Cattadori, Francesca and Di Micco, Rosa and Esposito, Emanuela and Sgarella, Adele and Cattaneo, Silvia and Busani, Massimo and Dessena, Massimo and Bianchi, Anna and Cretella, Elisabetta and Ripoll Orts, Francisco and Mueller, Michael and Tinterri, Corrado and Chahuan Manzur, Badir Jorge and Benedetto, Chiara and Veronesi, Paolo",
+      "journal": "JAMA oncology",
+      "year": "2023",
+      "volume": "9",
+      "issue": "11",
+      "pages": "1557-1564",
+      "abstract": "Sentinel lymph node biopsy (SLNB) is the standard of care for axillary node staging of patients with early breast cancer (BC), but its necessity can be questioned since surgery for examination of axillary nodes is not performed with curative intent."
+    },
+    {
+      "pmid": "36791159",
+      "doi": "10.1056/NEJMoa2207586",
+      "title": "Breast-Conserving Surgery with or without Irradiation in Early Breast Cancer.",
+      "authors": "Kunkler, Ian H and Williams, Linda J and Jack, Wilma J L and Cameron, David A and Dixon, J Michael",
+      "journal": "The New England journal of medicine",
+      "year": "2023",
+      "volume": "388",
+      "issue": "7",
+      "pages": "585-594",
+      "abstract": "Limited level 1 evidence is available on the omission of radiotherapy after breast-conserving surgery in older women with hormone receptor-positive early breast cancer receiving adjuvant endocrine therapy."
+    },
+    {
+      "pmid": "36521078",
+      "doi": "10.1200/JCO.22.01064",
+      "title": "Adjuvant Exemestane With Ovarian Suppression in Premenopausal Breast Cancer: Long-Term Follow-Up of the Combined TEXT and SOFT Trials.",
+      "authors": "Pagani, Olivia and Walley, Barbara A and Fleming, Gini F and Colleoni, Marco and L\u00e1ng, Istv\u00e1n and Gomez, Henry L and Tondini, Carlo and Burstein, Harold J and Goetz, Matthew P and Ciruelos, Eva M and Stearns, Vered and Bonnefoi, Herv\u00e9 R and Martino, Silvana and Geyer, Charles E and Chini, Claudio and Puglisi, Fabio and Spazzapan, Simon and Ruhstaller, Thomas and Winer, Eric P and Ruepp, Barbara and Loi, Sherene and Coates, Alan S and Gelber, Richard D and Goldhirsch, Aron and Regan, Meredith M and Francis, Prudence A",
+      "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+      "year": "2023",
+      "volume": "41",
+      "issue": "7",
+      "pages": "1376-1382",
+      "abstract": ""
+    }
+  ]
+}

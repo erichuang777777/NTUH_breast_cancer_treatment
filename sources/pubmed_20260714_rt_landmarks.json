@@ -1,0 +1,54 @@
+{
+  "query": "(\"Breast-Conserving Surgery with or without Irradiation in Early Breast Cancer\"[Title] OR (FAST-Forward[Title/Abstract] AND \"10-year\"[Title/Abstract]))",
+  "count": 4,
+  "results": [
+    {
+      "pmid": "42134381",
+      "doi": "10.1016/S1470-2045(26)00076-8",
+      "title": "Hypofractionated breast radiotherapy for 1 week versus 3 weeks (FAST-Forward): 10-year efficacy and late normal tissue effects from a multicentre, open-label, non-inferiority, phase 3, randomised controlled trial and 5-year efficacy results from a randomised axillary substudy.",
+      "authors": "Brunt, Adrian Murray and Cafferty, Fay H and Kirby, Anna M and Patel, Jaymini and Sydenham, Mark A and Haviland, Joanne S and Griffin, Susan and Chivardi, Carlos and Fleming, Helen and Coles, Charlotte E and Bloomfield, David J and Chan, Charlie and Cleator, Susan and Goodman, Andy and Griffin, Clare L and Kirwan, Cliona C and Nabi, Zohal and Sawyer, Elinor and Somaiah, Navita and Syndikus, Isabel and Venables, Karen and Wheatley, Duncan A and Yarnold, John R and Bliss, Judith M",
+      "journal": "The Lancet. Oncology",
+      "year": "2026",
+      "volume": "27",
+      "issue": "6",
+      "pages": "686-698",
+      "abstract": "FAST-Forward aimed to identify a 1-week adjuvant radiotherapy schedule for early-stage breast cancer that was as safe and efficacious as the standard 3-week schedule of 40 Gy in 15 fractions over 3 weeks. Primary analysis showed non-inferiority of 5-year ipsilateral breast recurrence for 26 Gy and 27 Gy in five fractions over 1 week, with 26 Gy also having similar results to 40 Gy for normal tissue effects. Here, we report 10-year outcomes of the FAST-Forward trial and 5-year efficacy outcomes of a substudy assessing the approach in patients requiring axillary treatment."
+    },
+    {
+      "pmid": "41168361",
+      "doi": "10.1007/s00066-025-02481-1",
+      "title": "DEGRO statement on the FAST-Forward trial: 10-year data of ultrahypofractionated radiation therapy for breast cancer.",
+      "authors": "Matuschek, C and Borm, K and H\u00f6rner-Rieber, J and Dellas, K and Duma, N M and Dunst, J and Fietkau, R and Hehr, T and Pazos, M and Strnad, V and Budach, W and Piroth, M D and Krug, D",
+      "journal": "Strahlentherapie und Onkologie : Organ der Deutschen Rontgengesellschaft ... [et al]",
+      "year": "2026",
+      "volume": "202",
+      "issue": "1",
+      "pages": "1-4",
+      "abstract": ""
+    },
+    {
+      "pmid": "34652952",
+      "doi": "10.1200/OP.21.00635",
+      "title": "Advances in Breast Cancer Radiotherapy: Implications for Current and Future Practice.",
+      "authors": "Shah, Chirag and Al-Hilli, Zahraa and Vicini, Frank",
+      "journal": "JCO oncology practice",
+      "year": "2021",
+      "volume": "17",
+      "issue": "12",
+      "pages": "697-706",
+      "abstract": "Radiation therapy (RT) is an essential component in the management of breast cancer. Following breast-conserving surgery (BCS), adjuvant RT is the standard of care for most patients. Traditionally, RT was delivered with standard whole breast irradiation (WBI) over 5-7 weeks following BCS. However, WBI regimens have evolved; hypofractionated WBI now represents the standard approach, reducing the duration of treatment to 3-4 weeks. Over the past year, five-fraction WBI regimens have also emerged as standard of care for some patients based on data from the FAST and FAST-Forward trials. An alternative to WBI that is also available for patients with early-stage breast cancer following BCS is partial breast irradiation, which can reduce the duration of treatment and the volume of breast tissue irradiated. Outcomes from multiple randomized trials with over a 10-year follow-up have demonstrated the safety and efficacy of partial breast irradiation approaches. Single-fraction intraoperative RT has also been evaluated in two prospective trials although the outcomes available, as well as current guidelines, do not support its utilization outside of prospective studies. For patients requiring RT to the regional lymph nodes, data have demonstrated the safety of hypofractionated approaches for those undergoing BCS or mastectomy without reconstruction. Future directions for early-stage breast cancer radiotherapy include the study of even shorter regimens and studies evaluating the omission of RT versus omission of endocrine therapy for favorable-risk patients. Furthermore, studies are also underway evaluating shorter courses of radiation in patients undergoing breast reconstruction and the use of tumor genomics to identify appropriate patients for omission of radiation with limited nodal involvement."
+    },
+    {
+      "pmid": "33507331",
+      "doi": "10.1007/s00066-020-01744-3",
+      "title": "Moderate hypofractionation remains the standard of care for whole-breast radiotherapy in breast cancer: Considerations regarding FAST and FAST-Forward.",
+      "authors": "Krug, David and Baumann, Ren\u00e9 and Combs, Stephanie E and Duma, Marciana Nona and Dunst, J\u00fcrgen and Feyer, Petra and Fietkau, Rainer and Haase, Wulf and Harms, Wolfgang and Hehr, Thomas and Piroth, Marc D and Sedlmayer, Felix and Souchon, Rainer and Strnad, Vratislav and Budach, Wilfried",
+      "journal": "Strahlentherapie und Onkologie : Organ der Deutschen Rontgengesellschaft ... [et al]",
+      "year": "2021",
+      "volume": "197",
+      "issue": "4",
+      "pages": "269-280",
+      "abstract": "Moderate hypofractionation is the standard of care for adjuvant whole-breast radiotherapy after breast-conserving surgery for breast cancer. Recently, 10-year results from the FAST and 5\u2011year results from the FAST-Forward trial evaluating adjuvant whole-breast radiotherapy in 5\u00a0fractions over 5\u00a0weeks or 1\u00a0week have been published. This article summarizes recent data for moderate hypofractionation and results from the FAST and FAST-Forward trial on ultra-hypofractionation. While the FAST trial was not powered for comparison of local recurrence rates, FAST-Forward demonstrated non-inferiority for two ultra-hypofractionated regimens in terms of local control. In both trials, the higher-dose experimental arms resulted in elevated rates of late toxicity. For the lower dose experimental arms of 28.5\u202fGy over 5\u00a0weeks and 26\u202fGy over 1\u00a0week, moderate or marked late effects were similar in the majority of documented items compared to the respective standard arms, but significantly worse in some subdomains. The difference between the standard arm and the 26\u202fGy of the FAST-Forward trial concerning moderate or marked late effects increased with longer follow-up in disadvantage of the experimental arm for most items. For now, moderate hypofractionation with 40-42.5\u202fGy over 15-16\u00a0fractions remains the standard of care for the majority of patients with breast cancer who undergo whole-breast radiotherapy without regional nodal irradiation after breast-conserving surgery."
+    }
+  ]
+}

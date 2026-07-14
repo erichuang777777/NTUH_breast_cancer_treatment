@@ -1,0 +1,1 @@
+((monarchE[Title/Abstract] AND "overall survival"[Title/Abstract]) OR (NATALEE[Title/Abstract] AND "5-year follow-up"[Title/Abstract]) OR "Adjuvant Endocrine Therapy in Premenopausal Breast Cancer"[Title])

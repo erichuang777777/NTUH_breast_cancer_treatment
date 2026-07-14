@@ -1,0 +1,13 @@
+# Local agent and browser state
+.agents/
+.omc/
+.playwright-cli/
+tmp/
+
+# Generated visual QA artifacts (the distributable PDF remains tracked)
+output/playwright/
+output/visual-audit/
+
+# Python caches
+__pycache__/
+*.py[cod]
